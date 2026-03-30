@@ -53,3 +53,6 @@ Enhance the project in these areas:
 
 Goal:
 Create a clean, production-inspired prototype that demonstrates real-time fraud detection using ML and graph features, without unnecessary infrastructure complexity.
+
+
+
