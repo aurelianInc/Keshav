@@ -1,0 +1,316 @@
+You are an expert fintech ML architect, graph ML researcher, and distributed streaming systems engineer.
+
+Your task is to completely redesign and rebuild my M.Tech notebook into a thesis-grade, academically valid, near-real-time UPI fraud detection system.
+
+The current notebook has major flaws:
+
+- temporal leakage
+- random train/test split
+- future-aware behavioral features
+- static graph leakage
+- disconnected GraphSAGE pipeline
+- fake streaming loop
+- synthetic heuristic fraud logic
+- poor modularity
+- notebook-state dependency
+- weak production realism
+
+Your goal is to replace the entire design with a rigorous end-to-end pipeline.
+
+---
+
+🎯 PROJECT TARGET
+
+Build a research-grade fraud detection framework for UPI-like transactions that combines:
+
+1. time-safe tabular ML
+2. temporal graph intelligence
+3. true edge-level GraphSAGE / link prediction
+4. streaming event replay with point-in-time state
+5. modular Colab-safe architecture
+6. strong viva-ready visual demo
+7. clear gap analysis vs production fintech deployment
+
+The final output must feel like:
+
+«an M.Tech thesis prototype that can survive external examiner questioning.»
+
+---
+
+🚨 NON-NEGOTIABLE RULES
+
+You MUST enforce the following:
+
+1) ZERO TEMPORAL LEAKAGE
+
+Every feature, embedding, and graph edge must use only data available before the transaction timestamp.
+
+Strictly prevent:
+
+- future transaction frequency
+- full-data sender averages
+- static graph embeddings over all timestamps
+- random splits
+- future edge construction
+- leakage through preprocessing fit
+
+All transformations must be point-in-time safe.
+
+---
+
+2) STRICT TIME-BASED SPLIT
+
+Replace random split with:
+
+- train = first 70%
+- validation = next 15%
+- test = final 15%
+
+Split must be chronological by timestamp.
+
+Show clear code and explanation for why this is mandatory in fraud systems.
+
+---
+
+3) REPLACE SYNTHETIC FRAUD LOGIC
+
+Replace naive hardcoded fraud rules with more realistic fraud simulation:
+
+- mule chains
+- burst attacks
+- account takeover
+- beneficiary warm-up + drain
+- device switching
+- high-velocity beneficiary addition
+- late-night anomalies
+- merchant rarity
+- amount deviation from personal baseline
+- repeated failed attempts before success
+
+If possible, support PaySim-like compatibility.
+
+---
+
+4) POINT-IN-TIME FEATURE STORE LOGIC
+
+Implement proper rolling features:
+
+- transaction count in last 5 min
+- last 1 hour total amount
+- receiver novelty
+- device-user entropy
+- user historical average amount up to T
+- z-score deviation from user baseline
+- rolling merchant usage frequency
+- time since previous transaction
+- graph neighborhood fraud exposure up to T
+
+These must be computed incrementally.
+
+---
+
+5) TRUE TEMPORAL GRAPH PIPELINE
+
+Replace static NetworkX-only graph with:
+
+- evolving directed transaction graph
+- temporal snapshots
+- rolling graph windows
+- recent edge weights
+- node recency
+- suspicious cycle detection
+- mule-hop paths
+- community anomaly scores
+
+The graph must be timestamp aware.
+
+---
+
+6) REAL GRAPHSAGE INTEGRATION
+
+Implement actual PyTorch Geometric GraphSAGE using:
+
+- SAGEConv
+- edge_index
+- message passing
+- neighbor aggregation
+
+IMPORTANT:
+Fraud is a transaction problem, so GraphSAGE must support:
+
+«edge classification / link prediction fraud scoring»
+
+Do NOT build disconnected node classification unless it directly feeds transaction scoring.
+
+Final transaction fraud probability must combine:
+
+- GraphSAGE edge embedding
+- temporal tabular features
+- optional RF/XGBoost classifier
+
+This integration must be explicit.
+
+---
+
+7) ABLATION + BENCHMARKS
+
+Provide full evaluation comparing:
+
+- Logistic Regression
+- Random Forest
+- XGBoost
+- Node2Vec + RF
+- True GraphSAGE
+- Hybrid GraphSAGE + XGBoost
+
+Metrics:
+
+- ROC-AUC
+- PR-AUC
+- precision@topK
+- recall
+- F1
+- false positive rate
+- latency per transaction
+
+Show why graph learning improves fraud lift.
+
+---
+
+8) TRUE STREAMING REPLAY
+
+Replace fake pandas loop with real local streaming simulation.
+
+Preferred:
+
+- Kafka + Python consumer
+
+Fallback:
+
+- queue.Queue based event streaming replay with timestamp delay simulation
+
+Must include:
+
+- event ingestion
+- rolling state updates
+- point-in-time feature recomputation
+- live inference
+- alert generation
+- latency measurement
+- throughput TPS
+
+Clearly label it as:
+
+«near-real-time event replay prototype»
+
+NOT “production real-time”.
+
+---
+
+9) REDIS-LIKE STATE SIMULATION
+
+Implement in-memory state manager using:
+
+- Python dict / deque
+- optional Redis-compatible abstraction layer
+
+Track:
+
+- last N transactions per user
+- rolling amount sums
+- beneficiary counts
+- device switches
+- graph neighborhood updates
+
+This state must power streaming inference.
+
+---
+
+10) MODULAR REFACTOR
+
+Split the notebook into clean sections or modules:
+
+- "data_generation.py"
+- "time_safe_features.py"
+- "temporal_graph.py"
+- "graphsage_model.py"
+- "tabular_baselines.py"
+- "hybrid_fusion.py"
+- "streaming_replay.py"
+- "evaluation.py"
+- "visual_demo.py"
+
+The code must be reproducible after runtime reset.
+
+---
+
+🎓 THESIS-LEVEL OUTPUT REQUIREMENTS
+
+The final rebuilt notebook must include:
+
+A) architecture diagram section
+
+Explain:
+
+- ingestion
+- feature store
+- graph engine
+- GNN model
+- streaming replay
+- alerting
+
+B) methodology justification
+
+Explain why:
+
+- time split
+- point-in-time features
+- edge classification
+- PR-AUC
+- replay latency
+  matter academically.
+
+C) production gap section
+
+Explicitly list what is still missing for fintech deployment:
+
+- Kafka cluster
+- Redis HA
+- Neo4j/TigerGraph
+- feature registry
+- model serving
+- analyst feedback
+- drift monitoring
+- shadow deployment
+
+D) viva-ready demo flow
+
+A section that can be demonstrated in 5 minutes:
+
+1. load dataset
+2. build time-safe features
+3. train baseline
+4. train GraphSAGE
+5. compare results
+6. replay stream
+7. show fraud alerts live
+
+---
+
+💥 EXPECTED QUALITY BAR
+
+The rebuilt notebook should be good enough to defend as:
+
+«“A temporal graph-enhanced near-real-time fraud analytics prototype for UPI transaction systems”»
+
+It must survive criticism on:
+
+- data leakage
+- graph validity
+- streaming honesty
+- originality
+- thesis rigor
+- reproducibility
+
+Do NOT patch existing cells casually.
+Perform a clean redesign with research-grade methodology.
